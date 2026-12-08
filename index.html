@@ -32,7 +32,7 @@
         
         </style>
 
-        <link>
+        
         <title>Altura Cowork</title>
     </head>
     <body class="bg-background">
@@ -52,7 +52,7 @@
                 <span class="text-white">Menu</span>
             </label>
 
-            <nav class="hidden peer-checked:flex flex-col w-full gap-4 pt-6 text-slate-300 lg:flex lg:flex-row lg:8 lg:w-auto lg:p-0 lg:mr-80">
+            <nav class="hidden peer-checked:flex flex-col w-full gap-4 pt-6 text-slate-300 lg:flex lg:flex-row lg:gap-8 lg:w-auto lg:p-0 lg:mr-80">
                 <a  href="#" class="hover:border-b-4 border-accent focus:outline-none focus:border-b-2 focus:border-accent">Inicio</a>
                 <a  href="#" class="hover:border-b-4 border-accent focus:outline-none focus:border-b-2 focus:border-accent">Nosotros</a>
                 <a  href="#" class="hover:border-b-4 border-accent focus:outline-none focus:border-b-2 focus:border-accent">Espacios</a>
@@ -71,15 +71,15 @@
 
                 <p class="text-slate-300 text-center mt-7 mb-7">Escritorios, oficinas y salas listas para que tu equipo se concentre, se reúna y crezca sin preocuparse por nada más.</p>
 
-                <div class="">
-
+                <div>
                     <form action="" class="flex flex-col items-center justify-center gap-4 md:flex-row">
 
                         <input type="email" placeholder="tucorreo@ejemplo.com" class="border rounded-lg px-2 py-2 text-slate-300 focus:outline-none focus:ring-2 focus:ring-accent">
 
-                        <button type="submit" class="border border-accent rounded-lg px-2 py-2 bg-accent hover:bg-secundary hover:text-white focus:bg-secundary focus:text-white focus:outline-none focus:ring-1 focus:ring-accent">Reservar visitas</button>
+                        <button type="submit" class="border border-accent rounded-lg px-2 py-2 bg-accent hover:bg-secundary hover:text-white focus:bg-secundary focus:text-white focus:outline-none focus:ring-1 focus:ring-accent cursor-pointer">Reservar visitas</button>
                     </form>
                 </div>
+
             </section>
 
             <!--Nosotros-->
@@ -95,7 +95,7 @@
 
                     <div class="flex justify-center items-center md:justify-start">
                         <a href="#spaces" class="flex justify-center items-center gap-2 border border-accent bg-accent rounded-lg w-44 px-2 py-1 hover:bg-secundary hover:text-white focus:bg-secundary focus:text-white focus:outline-none focus:ring-1 focus:ring-accent">
-                            <span>Ver espaciados</span>
+                            <span>Ver espacios</span>
 
                             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25 21 12m0 0-3.75 3.75M21 12H3" />
@@ -112,7 +112,7 @@
 
             <!--Espacios-->
 
-            <section class="mt-20 mb-20 grid grid-cols-1 md:grid-cols-2">
+            <section id="spaces" class="mt-20 mb-20 grid grid-cols-1 md:grid-cols-2">
                 
                 <div>
                     <span class="border rounded-lg bg-cards text-accent px-2">Espacios</span>
@@ -126,13 +126,13 @@
                     <div class="card">
                         
                         <div class="flex flex-row gap-4">
-                            <div class="bg-accent w-10 h-10 border rounded-full flex items-center justify-center">
+                            <div class="bg-accent w-10 h-10 border rounded-full flex items-center justify-center shrink-0">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-5 stroke-[2.5]">
                                     <path fill-rule="evenodd" d="M2 4.25A2.25 2.25 0 0 1 4.25 2h11.5A2.25 2.25 0 0 1 18 4.25v8.5A2.25 2.25 0 0 1 15.75 15h-3.105a3.501 3.501 0 0 0 1.1 1.677A.75.75 0 0 1 13.26 18H6.74a.75.75 0 0 1-.484-1.323A3.501 3.501 0 0 0 7.355 15H4.25A2.25 2.25 0 0 1 2 12.75v-8.5Zm1.5 0a.75.75 0 0 1 .75-.75h11.5a.75.75 0 0 1 .75.75v7.5a.75.75 0 0 1-.75.75H4.25a.75.75 0 0 1-.75-.75v-7.5Z" clip-rule="evenodd" />
                                 </svg>
                             </div>
 
-                            <span class="text-white text-2xl font-bold">Escritorio flexible</span>
+                            <h3 class="text-white text-2xl font-bold">Escritorio flexible</h3>
                         </div>
                         
                         <p class="text-slate-300">Elige cualquier puesto libre y trabaja el día que quieras.</p>
@@ -141,13 +141,13 @@
                     <div class="card">
                         
                         <div class="flex flex-row gap-4">
-                            <div class="bg-accent w-10 h-10 border rounded-full flex items-center justify-center">
+                            <div class="bg-accent w-10 h-10 border rounded-full flex items-center justify-center shrink-0">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-5 stroke-[2.5]">
                                     <path fill-rule="evenodd" d="M8 7a5 5 0 1 1 3.61 4.804l-1.903 1.903A1 1 0 0 1 9 14H8v1a1 1 0 0 1-1 1H6v1a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1v-2a1 1 0 0 1 .293-.707L8.196 8.39A5.002 5.002 0 0 1 8 7Zm5-3a.75.75 0 0 0 0 1.5A1.5 1.5 0 0 1 14.5 7 .75.75 0 0 0 16 7a3 3 0 0 0-3-3Z" clip-rule="evenodd" />
                                 </svg>
                             </div>
 
-                            <span class="text-white text-2xl font-bold">Oficina privada</span>
+                            <h3 class="text-white text-2xl font-bold">Oficina privada</h3>
                         </div>
                         
                         <p class="text-slate-300">Un espacio cerrado para tu equipo, con llave y mobiliario incluido.</p>
@@ -156,19 +156,109 @@
                     <div class="card">
                         
                         <div class="flex flex-row gap-4">
-                            <div class="bg-accent w-10 h-10 border rounded-full flex items-center justify-center">
+                            <div class="bg-accent w-10 h-10 border rounded-full flex items-center justify-center shrink-0">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-5 stroke-[2.5]">
                                     <path d="M10 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM6 8a2 2 0 1 1-4 0 2 2 0 0 1 4 0ZM1.49 15.326a.78.78 0 0 1-.358-.442 3 3 0 0 1 4.308-3.516 6.484 6.484 0 0 0-1.905 3.959c-.023.222-.014.442.025.654a4.97 4.97 0 0 1-2.07-.655ZM16.44 15.98a4.97 4.97 0 0 0 2.07-.654.78.78 0 0 0 .357-.442 3 3 0 0 0-4.308-3.517 6.484 6.484 0 0 1 1.907 3.96 2.32 2.32 0 0 1-.026.654ZM18 8a2 2 0 1 1-4 0 2 2 0 0 1 4 0ZM5.304 16.19a.844.844 0 0 1-.277-.71 5 5 0 0 1 9.947 0 .843.843 0 0 1-.277.71A6.975 6.975 0 0 1 10 18a6.974 6.974 0 0 1-4.696-1.81Z" />
                                 </svg>
                             </div>
 
-                            <span class="text-white text-2xl font-bold">Salas de reunión</span>
+                            <h3 class="text-white text-2xl font-bold">Salas de reunión</h3>
                         </div>
                         
                         <p class="text-slate-300">Resérvalas por horas, con pantalla y videollamada listas.</p>
                     </div>
                 </div>
                 
+            </section>
+
+            <!--Preguntas Frecuentes-->
+
+            <section class="mt-20 mb-20 grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                <div>
+                    <h2 class="text-3xl text-white font-poppins font-extrabold mb-4">Preguntas frecuentes</h2>
+                    
+                    <div class="py-4 border-t-2 border-b-2 border-slate-300">
+
+                        <input type="checkbox" id="before-pay" class="peer sr-only">
+
+                        <div class="flex flex-row items-center justify-between">
+                            <p class="text-white font-bold">¿Puedo visitar antes de pagar?</p>
+
+                            <div class="border rounded-full border-accent bg-accent w-8 h-8 flex items-center justify-center hover:bg-secundary">
+                                <label for="before-pay" class="cursor-pointer">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-7 stroke-[2.5]">
+                                        <path d="M10.75 4.75a.75.75 0 0 0-1.5 0v4.5h-4.5a.75.75 0 0 0 0 1.5h4.5v4.5a.75.75 0 0 0 1.5 0v-4.5h4.5a.75.75 0 0 0 0-1.5h-4.5v-4.5Z" />
+                                    </svg>
+
+                                </label>
+                            </div>
+
+                        </div>
+
+                        <p class="hidden peer-checked:block text-white mt-2">Sí. Reserva una visita gratis y trabaja un día completo con nosotros</p>
+                    </div>
+
+                    <div class="py-4 border-b-2 border-slate-300">
+
+                        <input type="checkbox" id="membership" class="peer sr-only">
+
+                        <div class="flex flex-row items-center justify-between">
+                            <p class="text-white font-bold">¿Qué incluye la membresía?</p>
+
+                            <div class="border rounded-full border-accent bg-accent w-8 h-8 flex items-center justify-center hover:bg-secundary">
+                                <label for="membership" class="cursor-pointer">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-7 stroke-[2.5]">
+                                        <path d="M10.75 4.75a.75.75 0 0 0-1.5 0v4.5h-4.5a.75.75 0 0 0 0 1.5h4.5v4.5a.75.75 0 0 0 1.5 0v-4.5h4.5a.75.75 0 0 0 0-1.5h-4.5v-4.5Z" />
+                                    </svg>
+
+                                </label>
+                            </div>
+
+                        </div>
+
+                        <p class="hidden peer-checked:block text-white mt-2">Internet, café, impresión básica, lockers y acceso a eventos de la comunidad.</p>
+                    </div>
+                    
+                    <div class="py-4 border-b-2 border-slate-300">
+
+                        <input type="checkbox" id="plan" class="peer sr-only">
+
+                        <div class="flex flex-row items-center justify-between">
+                            <p class="text-white font-bold">¿Puedo cambiar de plan?</p>
+
+                            <div class="border rounded-full border-accent bg-accent w-8 h-8 flex items-center justify-center hover:bg-secundary">
+                                <label for="plan" class="cursor-pointer">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-7 stroke-[2.5]">
+                                        <path d="M10.75 4.75a.75.75 0 0 0-1.5 0v4.5h-4.5a.75.75 0 0 0 0 1.5h4.5v4.5a.75.75 0 0 0 1.5 0v-4.5h4.5a.75.75 0 0 0 0-1.5h-4.5v-4.5Z" />
+                                    </svg>
+
+                                </label>
+                            </div>
+
+                        </div>
+
+                        <p class="hidden peer-checked:block text-white mt-2">Claro. Puedes subir o bajar de plan cada mes sin penalidad.</p>
+                    </div>
+                    
+                </div>
+
+                <div class="mt-4">
+                    <h3 class="text-2xl text-white font-bold">¿Quieres conocer Altura?</h3>
+
+                    <p class="mt-2 text-slate-300">Suscríbete a nuestro boletín y recibe eventos, promociones y novedades de la comunidad.</p>
+
+                    <div>
+
+                    <form action="" class="mt-4 flex flex-col items-center justify-center gap-4 md:flex-row">
+
+                        <input type="email" placeholder="tucorreo@ejemplo.com" class="border rounded-lg px-2 py-2 text-slate-300 focus:outline-none focus:ring-2 focus:ring-accent">
+
+                        <button type="submit" class="border border-accent rounded-lg px-2 py-2 bg-accent hover:bg-secundary hover:text-white focus:bg-secundary focus:text-white focus:outline-none focus:ring-1 focus:ring-accent cursor-pointer">Suscribirme</button>
+                    </form>
+                </div>
+                </div>
+
             </section>
         
         </main>
